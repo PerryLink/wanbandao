@@ -1,0 +1,22 @@
+{
+  "name": "wanbandao",
+  "version": "0.0.1",
+  "description": "Famling / 玩伴岛 — name reservation for the Famling companion platform.",
+  "license": "MIT",
+  "author": "PerryLink",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PerryLink/wanbandao.git"
+  },
+  "homepage": "https://github.com/PerryLink/famling",
+  "publishConfig": {
+    "access": "public"
+  }
+}
